@@ -1,3 +1,6 @@
+
+
+
 # Background
 Any switch connected to an Arduino pin may "bounce".  What this means is that when the switch is opened or closed, there is a period of time when the pin may fluctuate between "High" and "Low" before settling into its final state.  
 
@@ -39,15 +42,14 @@ If that value has changed from its last state, the read will:
 * return the old value if it hasn't stayed in the new state for long enough
 * return and store the new value if it has stayed in the new state for long enough  
 
-## State Machine Picture
-pic goes here
+
 
 ## Some examples:  
-### Clean transition
-Insert pic here  
+### Normal case, no bounce
+![bounce simple](https://user-images.githubusercontent.com/43499190/47939653-b314e680-dead-11e8-9266-bea2191477f4.jpg)  
 ### Simple Bounce
-Insert pic here
-### Bounce up and down
-Insert pic here
+![bounce input](https://user-images.githubusercontent.com/43499190/47939656-b4deaa00-dead-11e8-84ee-5996646b8520.jpg)
 
+## State Machine Picture
+![debounce_state](https://user-images.githubusercontent.com/43499190/47939659-b60fd700-dead-11e8-8390-3db307c810ea.jpg)
 ## [Notes To Advanced Users](https://github.com/gsalaman/debouncer/wiki/Advanced-Notes)
