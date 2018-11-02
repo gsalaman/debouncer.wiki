@@ -31,6 +31,13 @@ The read function is remembering the last state of the pin we specified when cre
 If that value has changed from its last state, the read will:
 * return the old value if it hasn't stayed in the new state for long enough
 * return and store the new value if it has stayed in the new state for long enough  
+Some examples:  
+### Clean transition
+Insert pic here  
+### Simple Bounce
+Insert pic here
+### Bounce up and down
+Insert pic here
 
 
 
