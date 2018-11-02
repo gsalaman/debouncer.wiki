@@ -15,6 +15,11 @@ The debouncer library defines a new object type, **Debouncer**.  Each **Debounce
 
 By default, this library uses a debounce time of 50 ms.  
 
+If you want a different time, you can specify that when creating the **Debouncer**:  
+
+`Debouncer debounceButton(BUTTON_PIN, 10);  // Use a 10 ms debounce time`  
+ 
+
 
 Normally, you'd read the pin as follows:  
 
