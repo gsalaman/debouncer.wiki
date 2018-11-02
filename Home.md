@@ -56,7 +56,7 @@ This is a standard bounce example.  The pin was high, does a bounce between low 
 * The first read (the black arrow) happens with the pin high, and returns high.
 * The next read (the blue arrow) occurred right after the pin dropped low.  Since we haven't been low long enough, we read it as a high still.
 * Now the pin "bounces" high again. If we read it here, we'll return high.  (We weren't low long enough to warrant the pin's state to have gone "low")
-* Next, the bin goes low.  Like the previous example, reads here (green arrows) will return "high" until...
+* Next, the pin goes low.  Like the previous example, reads here (green arrows) will return "high" until...
 * We've been in the low state long enough (50ms), and thus we can return a "low". (black arrow again)
 ## State Machine Picture
 ![debounce_state](https://user-images.githubusercontent.com/43499190/47939659-b60fd700-dead-11e8-8390-3db307c810ea.jpg)
