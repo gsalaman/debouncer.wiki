@@ -31,7 +31,7 @@ Instead, to read the debounced verion, use:
 
 `pinvalue = debounceButton.read();`  
 
-A sample client can be found [here](https://github.com/gsalaman/debouncer_client)
+
 
 # So what's happening inside?
 The read function is remembering the last state of the pin we specified when creating the **Debouncer** object.  
