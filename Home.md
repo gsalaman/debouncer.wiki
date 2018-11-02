@@ -8,5 +8,10 @@ This can be solved in hardware multiple ways...one simple solution is to use a h
 
 
 # Usage
+The debouncer library defines a new object type, **Debouncer**.  Each **Debouncer** is associated with a specified Arduino pin.  Example:  
+
+`#define BUTTON_PIN 10  // pin 10 connected to our button we want to debounce  `
+`Debouncer debounceButton(BUTTON_PIN);  `
+
 
 
