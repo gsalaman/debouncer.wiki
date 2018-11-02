@@ -7,4 +7,5 @@ In addition, you can get more information on the interal bounce times of a given
 This does Serial prints to show any transitions on the line, marking when those transitions started, and whether we have any bounces on the line.  
 ###
 This can be turned off by calling debug with false.
-
+###
+A sample client can be found [here](https://github.com/gsalaman/debouncer_client)
