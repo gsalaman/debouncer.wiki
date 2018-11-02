@@ -45,9 +45,14 @@ If that value has changed from its last state, the read will:
 
 
 ## Some examples:  
-### Normal case, no bounce
+## Normal case, no bounce
 ![bounce simple](https://user-images.githubusercontent.com/43499190/47939653-b314e680-dead-11e8-9266-bea2191477f4.jpg)  
-### Simple Bounce
+This is the normal flow.  The pin is high on the first read, and since it already was high, the read function returns high.  
+
+
+When the pin goes low, any reads before our debounce time expires (50 ms in this example) will return high.  Only AFTER the pin stays low for 50 ms will the read return low.
+
+## Simple Bounce
 ![bounce input](https://user-images.githubusercontent.com/43499190/47939656-b4deaa00-dead-11e8-84ee-5996646b8520.jpg)
 
 ## State Machine Picture
