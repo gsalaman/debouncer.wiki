@@ -26,6 +26,11 @@ Instead, to read the debounced verion, use:
 
 `pinvalue = debounceButton.read();`  
 
+## So what's happening inside?
+The read function is remembering the last state of the pin we specified when creating the **Debouncer** object.  
+If that value has changed from its last state, the read will:
+* return the old value if it hasn't stayed in the new state for long enough
+* return and store the new value if it has stayed in the new state for long enough  
 
 
 
