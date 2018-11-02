@@ -45,6 +45,10 @@ Insert pic here
 ### Bounce up and down
 Insert pic here
 
+## A confusing bit
+It's important to note that the read function only does a single read of the pin.  Some sofware implementations will do multiple reads, and only return the value of the pin AFTER any debounce time has happened; this implemenation does not do that.  As such, the user is responsible for making sure enough reads happen to ensure a proper debounced value.  Put another way, make sure you are calling the read multiple times inside of the debounce time.  
 
+
+Usually, that's not an issue...for example, if you are doing a read inside of the main loop, and that loop is running frequently (at the Arduino's 16 MHz clock), you'll get MANY reads inside of the 50 ms time.  However, if your loop has a 100ms delay in it, subsequent reads will always 
 
 
