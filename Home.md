@@ -46,5 +46,5 @@ Insert pic here
 Insert pic here
 
 ## A note to advanced users
-This implementation does *NOT* do multiple reads of the pin before returning the value.  As such, if the reads happen at a rate slower than the debounce time, the pin will effectively NOT be debounced (although the fact you are reading slower may mean the pin doesn't need to be debounced at all).
+This implementation does *NOT* do multiple reads of the pin before returning the value.  As such, if the reads happen at a rate slower than the debounce time, the pin will effectively NOT be debounced and effectively you will have a one-read delay.  (although the fact you are reading slower may mean the pin doesn't need to be debounced at all...)
 
