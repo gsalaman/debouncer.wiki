@@ -4,13 +4,9 @@ Any switch connected to an Arduino pin may "bounce".  What this means is that wh
 Insert example here...  
 
 
-This can be solved in hardware multiple ways...one simple solution is to use a hardware circuit with a resistor and capacitor.  See "Resources" for more info on those solutions.  Debouncing can also be done in software.  This library provides a mechanism for doing so.
+This can be solved in hardware multiple ways...one simple solution is to use a hardware circuit with a resistor and capacitor.  See "[Resources](https://github.com/gsalaman/debouncer/wiki/Resources)" for more info on those solutions.  Debouncing can also be done in software.  This library provides a mechanism for doing so.
 
 
 # Usage
 
 
-
-# Resources
-* [A debouncer circuit calculator](http://protological.com/debounce-calaculator/)
-* [Good, but advanced, writeup on deboucing theories](http://www.ganssle.com/debouncing.htm)
