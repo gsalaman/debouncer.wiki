@@ -31,28 +31,26 @@ Instead, to read the debounced verion, use:
 
 `pinvalue = debounceButton.read();`  
 
-## So what's happening inside?
+# So what's happening inside?
 The read function is remembering the last state of the pin we specified when creating the **Debouncer** object.  
 If that value has changed from its last state, the read will:
 * return the old value if it hasn't stayed in the new state for long enough
 * return and store the new value if it has stayed in the new state for long enough  
 
 Some examples:  
-### Clean transition
+## Clean transition
 Insert pic here  
-### Simple Bounce
+## Simple Bounce
 Insert pic here
-### Bounce up and down
+## Bounce up and down
 Insert pic here
 
-## Notes to advanced users
+# Notes to advanced users
 This implementation does *NOT* do multiple reads of the pin before returning the value.  As such, if the reads happen at a rate slower than the debounce time, the pin will effectively NOT be debounced and you will have a one-read delay.  (although the fact you are reading slower may mean the pin doesn't need to be debounced at all...)  
 ###
-
-In addition, you can get more information on the interal bounce times of a given pin by turning on debug (via calling debug with true).  
-
+In addition, you can get more information on the interal bounce times of a given pin by turning on debug (via calling debug with true).
+###
 This does Serial prints to show any transitions on the line, marking when those transitions started, and whether we have any bounces on the line.  
-
-
+###
 This can be turned off by calling debug with false.
 
