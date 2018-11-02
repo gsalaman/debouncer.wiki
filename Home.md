@@ -13,7 +13,20 @@ The debouncer library defines a new object type, **Debouncer**.  Each **Debounce
 `#define BUTTON_PIN 10  // pin 10 connected to our button we want to debounce`  
 `Debouncer debounceButton(BUTTON_PIN);`  
 
-By default, this library uses a debounce time of 
+By default, this library uses a debounce time of 50 ms.  
+
+
+Normally, you'd read the pin as follows:  
+
+`int pinValue;`  
+`pinValue = digitalRead(BUTTON_PIN);`  
+
+
+Instead, to read the debounced verion, use:  
+
+`pinvalue = debounceButton.read();`  
+
+
 
 
 
