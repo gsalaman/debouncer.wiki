@@ -16,7 +16,7 @@ The debouncer library defines a new object type, **Debouncer**.  Each **Debounce
 `#define BUTTON_PIN 10  // pin 10 connected to our button we want to debounce`  
 `Debouncer debounceButton(BUTTON_PIN, HIGH);`  
 
-Note that the initial state of the pin needs to be specified...in this case, we're expecting the following code in "setup":  
+Note that the initial state of the pin needs to be specified...in this example, pin 10 was configured with a pull-up resistor, and therefore it's default state is "HIGH".  This corresponds to the following code in "setup":  
 `pinMode(BUTTON_PIN, INPUT_PULLUP);`
 
 By default, this library uses a debounce time of 50 ms.  
